@@ -115,12 +115,13 @@ repositories](https://github.com/umarfarooq3488?tab=repositories).
 
 ## 📊 GitHub at a Glance
 
-::: {align="center"}
+<div align="center">
 `<img height="165" src="https://github-readme-stats.vercel.app/api?username=umarfarooq3488&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats" />`{=html}
 `<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarfarooq3488&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />`{=html}
-
+</div>
+<div align="center">
 `<img src="https://streak-stats.demolab.com?user=umarfarooq3488&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />`{=html}
-:::
+</div>
 
 ------------------------------------------------------------------------
 
