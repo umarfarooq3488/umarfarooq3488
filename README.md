@@ -1,4 +1,4 @@
-::: {align="center"}
+<div align="center>
 # Muhammad Umer Farooq
 
 ### Software Engineering Student · Full-Stack Developer · AI Enthusiast
@@ -10,7 +10,7 @@ software more useful.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/m-u-f/)
 [![Live
 Project](https://img.shields.io/badge/Explore-LinkLine-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://linkline.netlify.app)
-:::
+</div>
 
 ------------------------------------------------------------------------
 
@@ -39,7 +39,7 @@ applications that solve real problems.
 
 ## 🛠️ Tech Stack
 
-::: {align="center"}
+<div aling="center">
 ### Languages
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111)
@@ -72,7 +72,7 @@ CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=t
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS
 Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-:::
+</div>
 
 ------------------------------------------------------------------------
 
@@ -116,11 +116,11 @@ repositories](https://github.com/umarfarooq3488?tab=repositories).
 ## 📊 GitHub at a Glance
 
 <div align="center">
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=umarfarooq3488&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarfarooq3488&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />`{=html}
+`<img height="165" src="https://github-readme-stats.vercel.app/api?username=umarfarooq3488&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats" />`
+`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarfarooq3488&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />`
 </div>
 <div align="center">
-`<img src="https://streak-stats.demolab.com?user=umarfarooq3488&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />`{=html}
+`<img src="https://streak-stats.demolab.com?user=umarfarooq3488&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />`
 </div>
 
 ------------------------------------------------------------------------
@@ -130,9 +130,9 @@ repositories](https://github.com/umarfarooq3488?tab=repositories).
 Have an interesting idea, a project to build, or an opportunity to
 collaborate? Feel free to reach out.
 
-::: {align="center"}
+<div align="center>
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/umarfarooq3488)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/m-u-f/)
 
 **Building. Learning. Improving.**
-:::
+</div>
